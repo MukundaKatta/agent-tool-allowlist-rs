@@ -1,0 +1,12 @@
+[package]
+name = "agent-tool-allowlist"
+version = "0.1.0"
+edition = "2021"
+description = "Allowlist/blocklist guard for LLM agent tool calls"
+license = "MIT"
+repository = "https://github.com/MukundaKatta/agent-tool-allowlist-rs"
+keywords = ["llm", "agent", "allowlist", "blocklist", "security"]
+categories = ["development-tools"]
+exclude = ["target/*", ".github/*", "*.log"]
+
+[dependencies]
